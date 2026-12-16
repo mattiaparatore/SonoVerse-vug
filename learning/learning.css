@@ -233,3 +233,8 @@ footer {
   a { color: black; }
   footer { padding: 1rem 0; }
 }
+
+/* Shared management table: matches the existing learning page typography. */
+.management-table th[scope="row"] { width: 30%; background: white; }
+.management-table tbody tr:last-child th { border-bottom: 0; }
+@media (max-width: 600px) { .management-table th[scope="row"] { width: 35%; } }
