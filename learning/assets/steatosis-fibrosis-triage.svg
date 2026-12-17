@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img" aria-labelledby="tree-title tree-desc">
+<title id="tree-title">Steatosis: initial fibrosis risk triage</title>
+<desc id="tree-desc">FIB-4 triage in stable adults with suspected metabolic steatotic liver disease. The main cutoffs apply at ages 35 to 65. Older adults use a lower cutoff of 2.0; younger adults need an alternative assessment when indicated. Clinical concern overrides a low score.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526476"/></marker></defs>
+<rect width="900" height="590" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b3e">
+<rect x="160" y="20" width="580" height="105" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="450.0" y="57.5" font-size="21" font-weight="700" text-anchor="middle" dominant-baseline="middle">Steatosis on imaging</text>
+<text x="450.0" y="87.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Assess cause and clinical context</text>
+<path d="M 450 125 V 155" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="160" y="155" width="580" height="105" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="450.0" y="192.5" font-size="21" font-weight="700" text-anchor="middle" dominant-baseline="middle">FIB-4</text>
+<text x="450.0" y="222.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Initial triage at ages 35–65*</text>
+<path d="M 450 260 V 290 H 155 V 340" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 450 260 V 340" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 450 260 V 290 H 745 V 340" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="20" y="340" width="270" height="145" rx="12" fill="#edf5ee" stroke="#5c8262" stroke-width="2"/>
+<text x="155.0" y="382.5" font-size="21" font-weight="700" text-anchor="middle" dominant-baseline="middle">&lt;1.3</text>
+<text x="155.0" y="412.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Lower risk</text>
+<text x="155.0" y="442.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Periodic reassessment</text>
+<rect x="315" y="340" width="270" height="145" rx="12" fill="#fff4e5" stroke="#d88a12" stroke-width="2"/>
+<text x="450.0" y="382.5" font-size="21" font-weight="700" text-anchor="middle" dominant-baseline="middle">1.3–2.67</text>
+<text x="450.0" y="412.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Elastography or ELF</text>
+<text x="450.0" y="442.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Further risk assessment</text>
+<rect x="610" y="340" width="270" height="145" rx="12" fill="#ffe2b8" stroke="#e77600" stroke-width="2"/>
+<text x="745.0" y="382.5" font-size="21" font-weight="700" text-anchor="middle" dominant-baseline="middle">&gt;2.67</text>
+<text x="745.0" y="412.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Hepatology review</text>
+<text x="745.0" y="442.5" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="middle">Further assessment</text>
+<text x="450" y="530" font-size="19" font-weight="400" text-anchor="middle" dominant-baseline="middle">*Age &gt;65: lower cutoff 2.0. Age &lt;35: FIB-4 is less reliable.</text>
+<text x="450" y="565" font-size="19" font-weight="400" text-anchor="middle" dominant-baseline="middle">Not for acute illness. Clinical concern overrides a low score.</text>
+</g></svg>
