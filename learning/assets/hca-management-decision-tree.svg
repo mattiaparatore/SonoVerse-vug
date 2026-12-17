@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1150" viewBox="0 0 900 1150" role="img" aria-labelledby="tree-title tree-desc">
+<title id="tree-title">Hepatocellular adenoma management decision tree</title>
+<desc id="tree-desc">Elective pathway for non-pregnant adults without acute bleeding or suspected malignancy. MRI characterisation leads to assessment of sex and proven beta-catenin mutation. Men and patients with proven beta-catenin mutation are assessed for resection irrespective of size. Women otherwise modify risk factors and repeat MRI at about six months. Persistent lesions at least five centimetres or lesions with continued growth are assessed for resection. Stable or regressing lesions below five centimetres undergo surveillance, every six months for two years and then annually using ACG 2024.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526476"/></marker></defs>
+<rect width="900" height="1150" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b3e">
+<rect x="180" y="20" width="540" height="110" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="450.0" y="45.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Presumed HCA</text>
+<text x="450.0" y="75.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Multiphase liver MRI</text>
+<text x="450.0" y="105.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">MDT ± biopsy if indeterminate</text>
+<path d="M 450 130 V 160" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polygon points="450,160.0 690.0,235 450,310.0 210.0,235" fill="#fff4e5" stroke="#d88a12" stroke-width="2"/>
+<text x="450" y="220" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Male or proven</text>
+<text x="450" y="250" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">β-catenin mutation?</text>
+<path d="M 210 235 H 175 V 370" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="140" y="320" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">Yes</text>
+<path d="M 690 235 H 770 V 335 H 655 V 370" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="690" y="320" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">No</text>
+<rect x="20" y="370" width="310" height="140" rx="12" fill="#ffe2b8" stroke="#e77600" stroke-width="2"/>
+<text x="175.0" y="410.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Hepatobiliary review</text>
+<text x="175.0" y="440.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Resection assessment</text>
+<text x="175.0" y="470.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">irrespective of size</text>
+<rect x="430" y="370" width="450" height="140" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="655.0" y="410.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Women: modify risk factors</text>
+<text x="655.0" y="440.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Stop implicated hormones</text>
+<text x="655.0" y="470.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Weight reduction if appropriate</text>
+<path d="M 655 510 V 550" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="430" y="550" width="450" height="90" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="655.0" y="580.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Repeat MRI</text>
+<text x="655.0" y="610.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">after about 6 months*</text>
+<path d="M 655 640 V 680" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polygon points="655,680.0 875.0,755 655,830.0 435.0,755" fill="#fff4e5" stroke="#d88a12" stroke-width="2"/>
+<text x="655" y="740" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Lesion ≥5 cm</text>
+<text x="655" y="770" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">or continued growth?</text>
+<path d="M 435 755 H 320 V 915" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="283" y="850" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">Yes</text>
+<path d="M 875 755 H 890 V 875 H 710 V 915" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="850" y="850" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">No</text>
+<rect x="140" y="915" width="360" height="130" rx="12" fill="#ffe2b8" stroke="#e77600" stroke-width="2"/>
+<text x="320.0" y="965.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Hepatobiliary review</text>
+<text x="320.0" y="995.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Consider resection</text>
+<rect x="540" y="915" width="340" height="130" rx="12" fill="#edf5ee" stroke="#5c8262" stroke-width="2"/>
+<text x="710.0" y="950.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Stable or regressing &lt;5 cm</text>
+<text x="710.0" y="980.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Imaging every 6 months</text>
+<text x="710.0" y="1010.0" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">for 2 years, then annually</text>
+<text x="450" y="1090" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="400">*ACG allows 6–12 months in selected women with lesions ≥5 cm.</text>
+<text x="450" y="1124" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="400">Early surveillance shown: ACG 2024. EASL intervals differ; see the table.</text>
+</g></svg>
