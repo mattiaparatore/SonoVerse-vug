@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1210" viewBox="0 0 900 1210" role="img" aria-labelledby="tree-title tree-desc">
+<title id="tree-title">HCC: from a suspicious nodule to a management plan</title>
+<desc id="tree-desc">A suspicious nodule at least one centimetre or another diagnostic trigger leads to multiphase CT or contrast MRI and review of the risk setting. Indeterminate findings need multidisciplinary review and additional imaging or biopsy as appropriate. Established HCC leads to staging, assessment of liver reserve and performance status, and selection of a curative-intent option or other individualised treatment. Subcentimetre surveillance findings and acute infection follow separate routes in the accompanying table.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526476"/></marker></defs>
+<rect width="900" height="1210" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b3e">
+<rect x="160" y="20" width="580" height="105" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="450.0" y="57.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Suspicious nodule ≥1 cm</text>
+<text x="450.0" y="87.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">or another diagnostic trigger</text>
+<path d="M 450 125 V 155" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="160" y="155" width="580" height="105" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="450.0" y="192.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Multiphase CT or contrast MRI</text>
+<text x="450.0" y="222.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Review the eligible risk setting</text>
+<path d="M 450 260 V 295" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polygon points="450,295.0 665.0,365 450,435.0 235.0,365" fill="#fff4e5" stroke="#d88a12" stroke-width="2"/>
+<text x="450" y="350" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">HCC diagnosis</text>
+<text x="450" y="380" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">established?</text>
+<path d="M 235 365 H 180 V 495" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="140" y="450" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">No</text>
+<path d="M 665 365 H 680 V 495" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="720" y="450" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">Yes</text>
+<rect x="20" y="495" width="350" height="145" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="195.0" y="537.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Liver multidisciplinary team</text>
+<text x="195.0" y="567.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Additional imaging ± biopsy</text>
+<text x="195.0" y="597.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">according to the context</text>
+<rect x="420" y="495" width="460" height="145" rx="12" fill="#eaf3f8" stroke="#4287a9" stroke-width="2"/>
+<text x="650.0" y="537.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Stage and assess</text>
+<text x="650.0" y="567.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Tumour burden · liver reserve</text>
+<text x="650.0" y="597.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Performance status</text>
+<path d="M 650 640 V 685" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polygon points="650,685.0 875.0,760 650,835.0 425.0,760" fill="#fff4e5" stroke="#d88a12" stroke-width="2"/>
+<text x="650" y="745" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Curative-intent</text>
+<text x="650" y="775" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">option feasible?</text>
+<path d="M 425 760 H 250 V 925" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="210" y="865" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">Yes</text>
+<path d="M 875 760 H 890 V 875 H 695 V 925" fill="none" stroke="#526476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="850" y="855" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">No</text>
+<rect x="30" y="925" width="425" height="165" rx="12" fill="#edf5ee" stroke="#5c8262" stroke-width="2"/>
+<text x="242.5" y="977.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Assess eligibility for</text>
+<text x="242.5" y="1007.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Resection · transplantation</text>
+<text x="242.5" y="1037.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Local ablation</text>
+<rect x="490" y="925" width="400" height="165" rx="12" fill="#ffe2b8" stroke="#e77600" stroke-width="2"/>
+<text x="690.0" y="977.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="700">Individual treatment selection</text>
+<text x="690.0" y="1007.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Locoregional · systemic</text>
+<text x="690.0" y="1037.5" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400">Supportive care</text>
+<text x="450" y="1140" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="400">Reassess options as disease, liver function and goals change.</text>
+<text x="450" y="1180" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="400">Subcentimetre findings or suspected acute infection: see the table.</text>
+</g></svg>
